@@ -1,0 +1,49 @@
+# Compiled binaries
+block_a_correctness
+block_b_linearity
+block_c_benchmarks
+block_d_louds
+block_e_compression
+block_f_tail_latency
+block_g_downstream
+block_h_worked_examples
+profiler
+profiler_isolated
+
+# Object files
+*.o
+*.a
+
+# Experiment output (regenerated on each run)
+*_output*.txt
+all_block_outputs.txt
+SPPS_Complete_Terminal_Output.txt
+SPPS_Exhaustive_Research_Report.txt
+counters_*_raw.xml
+
+# Profiling traces
+*.trace/
+profile_*/
+*.data
+*.data.old
+
+# AMD uProf output
+AMDuProf_*/
+uprof_*/
+
+# Large raw data (keep edge-list extracts, ignore raw sources)
+sqlite3_ast.json
+xmark.xml
+sqlite3.c
+sqlite3.h
+
+# OS metadata
+.DS_Store
+Thumbs.db
+*~
+
+# Editor
+*.swp
+*.swo
+.vscode/
+.idea/
