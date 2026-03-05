@@ -1,3 +1,5 @@
+// SPPS Correctness Test Suite v1.0
+// Implements encode-decode-verify for rooted directed ordered trees
 // block_a_correctness.cpp — SPPS Correctness Proofs (Block A)
 // Tests A1–A5: General fuzzing, directed edge stress, sibling order stress,
 // directed edge worked example, boundary cases.
