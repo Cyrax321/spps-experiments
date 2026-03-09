@@ -1,4 +1,4 @@
-// Block H: Worked Examples for Paper (Sections 3.2-3.4)
+// Block H: Complete Worked Examples for Paper
 // block_h_worked_examples.cpp — Worked Examples for Paper (Block H)
 // H1: Complete encoding trace for n=7 standard tree (all d=+1)
 // H2: Complete decoding trace for same n=7 tree
