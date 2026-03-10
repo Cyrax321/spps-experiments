@@ -1,4 +1,4 @@
-// Block B: O(n) Linearity Proof — 4 Topologies x 8 Scales
+// Block B: O(n) Linearity Proof — Complete
 // block_b_linearity.cpp — O(n) Linearity Proof (Block B)
 // Tests B1–B5: Path graph, star graph, balanced binary, random AST-like
 // Measures encode time across 8 sizes, 30 trials each.
