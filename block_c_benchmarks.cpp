@@ -1,4 +1,4 @@
-// Block C: Real Dataset Benchmarks — 4 Methods x 3 Datasets
+// Block C: Complete Benchmark Suite
 // block_c_benchmarks.cpp — Real Dataset Benchmarks (Block C)
 // C1: Django AST rerun with LOUDS added
 // C2: sqlite3 Clang AST
