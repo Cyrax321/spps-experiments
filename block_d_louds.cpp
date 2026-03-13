@@ -1,3 +1,4 @@
+// Block D: LOUDS Baseline Integration — Head-to-Head
 // block_d_louds.cpp — LOUDS Baseline Integration (Block D)
 // D1: Implement LOUDS (Level-Order Unary Degree Sequence) for tree encoding
 // D2: Head-to-head comparison table vs SPPS, Protobuf, FlatBuffers
