@@ -1,4 +1,3 @@
-// Block E: Compression Experiments — zstd Integration
 // block_e_compression.cpp — Compression Experiments (Block E)
 // E1: SPPS + zstd on all three datasets
 // E2: Compression across topologies at n=1M
