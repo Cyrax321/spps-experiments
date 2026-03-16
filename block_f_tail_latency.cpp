@@ -1,3 +1,4 @@
+// Block F: Tail Latency and Variance Analysis
 // block_f_tail_latency.cpp — Tail Latency and Variance (Block F)
 // F1: P50, P90, P95, P99, Max for encode and total-read per dataset per format
 // F2: Cross-dataset CV% stability
