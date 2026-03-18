@@ -1,4 +1,3 @@
-// Block G: Downstream Macro-Benchmark — Mock Compiler Pass
 // block_g_downstream.cpp — Downstream Macro-Benchmark (Block G)
 // G1: Load Django AST from disk → deserialize → DFS max-depth
 // Tests real-world end-to-end pipeline: SPPS vs Protobuf (Arena)
