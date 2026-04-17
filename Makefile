@@ -1,3 +1,8 @@
+# ================================================================
+# SPPS Experiment Suite — Build System
+# Target: Linux x86-64 (Ubuntu 22.04, AMD Ryzen 5 7235HS)
+# Compiler: g++ -std=c++17 -O3 -march=native
+# ================================================================
 # SPPS Experiment Suite — Makefile
 # Platform: Linux x86-64 (Ubuntu 22.04)
 # Compiler: g++ -std=c++17 -O3 -march=native
