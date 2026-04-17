@@ -79,7 +79,7 @@ All experiments run on **Linux (Ubuntu 22.04 LTS x86_64)** and are profiled usin
 | **Compiler** | g++ 11.x (`-std=c++17 -O3 -march=native`) |
 | **Profiling** | `perf stat` + `AMD uProf` |
 
-> **Important:** All benchmark numbers in this repository and in the paper are currently populated based on the reference run. Results will be updated natively upon completing runs on this configuration.
+> **Important:** All benchmark numbers in this repository and in the paper are pending the results of the finalized runs on this specific machine configuration.
 
 ---
 
@@ -169,12 +169,12 @@ Verifies SPPS encode → decode round-trip correctness through exhaustive fuzzin
 
 | Test | Count | Result |
 |---|---|---|
-| A1: General fuzzing (random trees) | 10,000 |  10,000/10,000 PASS |
-| A2: Directed-edge stress test | 1,000 |  1,000/1,000 PASS |
-| A3: Sibling-order stress test | 1,000 |  1,000/1,000 PASS |
-| A4: Worked example (n=9) | 1 |  PASS |
-| A5: Boundary cases (n=1,2,3) | — |  PASS |
-| **Total** | **12,006** | ** ALL PASS** |
+| A1: General fuzzing (random trees) | 10,000 |  [TBD] |
+| A2: Directed-edge stress test | 1,000 |  [TBD] |
+| A3: Sibling-order stress test | 1,000 |  [TBD] |
+| A4: Worked example (n=9) | 1 |  [TBD] |
+| A5: Boundary cases (n=1,2,3) | — |  [TBD] |
+| **Total** | **12,006** | ** [TBD]** |
 
 ---
 
@@ -184,10 +184,10 @@ Measures SPPS encode time (30 trials/size) across 4 topologies and fits a linear
 
 | Topology | Slope (ns/node) | R² | Linear? |
 |---|---|---|---|
-| B1: Path Graph | 7.52 | 0.998818 |  Yes |
-| B2: Star Graph | 6.18 | 0.998267 |  Yes |
-| B3: Balanced Binary Tree | 8.11 | 0.999944 |  Yes (R²≥0.999) |
-| B4: Random AST-Like (12-point fine-grained) | 17.32 | 0.999939 |  Yes (R²≥0.999) |
+| B1: Path Graph | [TBD] | [TBD] |  [TBD] |
+| B2: Star Graph | [TBD] | [TBD] |  [TBD] |
+| B3: Balanced Binary Tree | [TBD] | [TBD] |  [TBD] |
+| B4: Random AST-Like (12-point fine-grained) | [TBD] | [TBD] |  [TBD] |
 
 ---
 
@@ -199,28 +199,28 @@ Measures SPPS encode time (30 trials/size) across 4 topologies and fits a linear
 
 | Method | Enc (ms) | Dec (ms) | DFS (ms) | Total (ms) | Size (B) | B/node |
 |---|---|---|---|---|---|---|
-| **SPPS** | **24.96** | **17.34** | **25.65** | **67.95** | 18,604,592 | 8.00 |
-| LOUDS | 42.61 | 71.62 | 27.47 | 141.70 | 581,394 | 0.25 |
-| FlatBuffers | 179.62 | 0.00 | 39.98 | 219.60 | 46,511,508 | 20.00 |
-| Protobuf | 113.62 | 57.43 | 27.61 | 198.67 | 14,246,489 | 6.13 |
+| **SPPS** | **[TBD]** | **[TBD]** | **[TBD]** | **[TBD]** | [TBD] | [TBD] |
+| LOUDS | [TBD] | [TBD] | [TBD] | [TBD] | [TBD] | [TBD] |
+| FlatBuffers | [TBD] | [TBD] | [TBD] | [TBD] | [TBD] | [TBD] |
+| Protobuf | [TBD] | [TBD] | [TBD] | [TBD] | [TBD] | [TBD] |
 
 #### sqlite3 AST (n = 503,141)
 
 | Method | Enc (ms) | Dec (ms) | DFS (ms) | Total (ms) | Size (B) | B/node |
 |---|---|---|---|---|---|---|
-| **SPPS** | **12.65** | **6.52** | **11.23** | **30.40** | 4,025,120 | 8.00 |
-| LOUDS | 7.04 | 12.39 | 7.82 | 27.25 | 125,786 | 0.25 |
-| FlatBuffers | 36.83 | 0.00 | 9.82 | 46.65 | 10,062,828 | 20.00 |
-| Protobuf | 25.60 | 12.21 | 6.75 | 44.56 | 3,024,640 | 6.01 |
+| **SPPS** | **[TBD]** | **[TBD]** | **[TBD]** | **[TBD]** | [TBD] | [TBD] |
+| LOUDS | [TBD] | [TBD] | [TBD] | [TBD] | [TBD] | [TBD] |
+| FlatBuffers | [TBD] | [TBD] | [TBD] | [TBD] | [TBD] | [TBD] |
+| Protobuf | [TBD] | [TBD] | [TBD] | [TBD] | [TBD] | [TBD] |
 
 #### XMark XML (n = 500,000)
 
 | Method | Enc (ms) | Dec (ms) | DFS (ms) | Total (ms) | Size (B) | B/node |
 |---|---|---|---|---|---|---|
-| **SPPS** | **6.47** | **5.39** | **6.94** | **18.80** | 3,999,992 | 8.00 |
-| LOUDS | 7.85 | 14.44 | 7.74 | 30.03 | 125,001 | 0.25 |
-| FlatBuffers | 36.68 | 0.00 | 10.24 | 46.92 | 10,000,008 | 20.00 |
-| Protobuf | 27.35 | 13.39 | 7.80 | 48.55 | 3,012,185 | 6.02 |
+| **SPPS** | **[TBD]** | **[TBD]** | **[TBD]** | **[TBD]** | [TBD] | [TBD] |
+| LOUDS | [TBD] | [TBD] | [TBD] | [TBD] | [TBD] | [TBD] |
+| FlatBuffers | [TBD] | [TBD] | [TBD] | [TBD] | [TBD] | [TBD] |
+| Protobuf | [TBD] | [TBD] | [TBD] | [TBD] | [TBD] | [TBD] |
 
 ---
 
@@ -230,12 +230,12 @@ Head-to-head on Django AST (30 trials). LOUDS accelerated with O(1) rank/select 
 
 | Method | Enc (ms) | Dec (ms) | DFS (ms) | Total (ms) | Size (B) | B/node |
 |---|---|---|---|---|---|---|
-| **SPPS** | **23.87** | **16.79** | **25.16** | **65.82** | 18,604,592 | 8.00 |
-| LOUDS | 38.60 | 69.96 | 26.87 | 135.44 | 581,394 | 0.25 |
-| FlatBuffers | 176.74 | 0.00 | 38.51 | 215.26 | 46,511,508 | 20.00 |
-| Protobuf | 111.99 | 56.94 | 26.85 | 195.79 | 14,246,489 | 6.13 |
+| **SPPS** | **[TBD]** | **[TBD]** | **[TBD]** | **[TBD]** | [TBD] | [TBD] |
+| LOUDS | [TBD] | [TBD] | [TBD] | [TBD] | [TBD] | [TBD] |
+| FlatBuffers | [TBD] | [TBD] | [TBD] | [TBD] | [TBD] | [TBD] |
+| Protobuf | [TBD] | [TBD] | [TBD] | [TBD] | [TBD] | [TBD] |
 
-**Speedup of SPPS over accelerated LOUDS: 2.06×**
+**Speedup of SPPS over accelerated LOUDS: [TBD]×**
 
 ---
 
@@ -245,11 +245,11 @@ All formats pass through the **same** zstd pipeline (apples-to-apples, Django AS
 
 | Format | Raw B/node | zstd-1 B/node | zstd-3 B/node | Ratio |
 |---|---|---|---|---|
-| SPPS | 8.00 | 3.30 | 3.28 | 2.44× |
-| Protobuf (Arena) | 6.13 | 3.97 | 2.00 | 3.07× |
-| FlatBuffers | 20.00 | 6.07 | 6.01 | 3.33× |
+| SPPS | [TBD] | [TBD] | [TBD] | [TBD]× |
+| Protobuf (Arena) | [TBD] | [TBD] | [TBD] | [TBD]× |
+| FlatBuffers | [TBD] | [TBD] | [TBD] | [TBD]× |
 
-> Protobuf's varint encoding produces more compressible output than SPPS's fixed-width int64 (2.00 vs 3.28 B/node compressed). This is called out explicitly in the paper.
+> Protobuf's varint encoding commonly produces more compressible output than SPPS's fixed-width int64. This is called out explicitly in the paper.
 
 ---
 
@@ -259,12 +259,12 @@ All formats pass through the **same** zstd pipeline (apples-to-apples, Django AS
 
 | Dataset | Encode CV% | TotalRead CV% |
 |---|---|---|
-| Django AST | 1.66 | 0.65 |
-| sqlite3 AST | 2.98 | 1.30 |
-| XMark XML | 2.14 | 1.55 |
-| **Mean** | **2.26** | **1.17** |
+| Django AST | [TBD] | [TBD] |
+| sqlite3 AST | [TBD] | [TBD] |
+| XMark XML | [TBD] | [TBD] |
+| **Mean** | **[TBD]** | **[TBD]** |
 
-All CV% values are well within the 5% stability threshold.
+All CV% values are expected to be well within the 5% stability threshold.
 
 ---
 
@@ -274,17 +274,17 @@ End-to-end pipeline: encode → serialize → deserialize → DFS max-depth (Dja
 
 | Metric | SPPS | Protobuf (Arena) | Speedup |
 |---|---|---|---|
-| Encode (ms) | 23.78 | 111.17 | **4.67×** |
-| Decode (ms) | 16.60 | 56.04 | **3.38×** |
-| DFS Max-Depth (ms) | 32.67 | 27.21 | 0.83× |
-| **Total Pipeline (ms)** | **73.04** | **194.42** | **2.66×** |
-| Max Depth Found | 28 | 28 | — |
+| Encode (ms) | [TBD] | [TBD] | **[TBD]×** |
+| Decode (ms) | [TBD] | [TBD] | **[TBD]×** |
+| DFS Max-Depth (ms) | [TBD] | [TBD] | [TBD]× |
+| **Total Pipeline (ms)** | **[TBD]** | **[TBD]** | **[TBD]×** |
+| Max Depth Found | [TBD] | [TBD] | — |
 
 ---
 
 ### Block H — Worked Examples
 
-Step-by-step encode/decode traces for paper verification (n=7 figure example and n=9). All intermediate values (degree sequence, omega values, direction flags, child ranks) are printed and verified. Status: **PASS**.
+Step-by-step encode/decode traces for paper verification (n=7 figure example and n=9). All intermediate values (degree sequence, omega values, direction flags, child ranks) are printed and verified. Status: **[TBD]**.
 
 ---
 
@@ -292,13 +292,13 @@ Step-by-step encode/decode traces for paper verification (n=7 figure example and
 
 | Claim | Evidence |
 |---|---|
-| SPPS is **O(n)** linear time | Block B: R²≥0.999 for all 4 topologies |
-| SPPS is correct by construction | Block A: 12,006/12,006 tests PASS |
-| SPPS is **2.06×** faster (roundtrip) than accelerated LOUDS | Block D, Django AST |
-| SPPS is **2.66×** faster end-to-end than Protobuf (Arena) | Block G |
-| SPPS uses **2.05×** less RAM than Protobuf | Memory profiling (174 MB vs 356 MB) |
-| SPPS achieves **1.42×** fewer retired instructions than LOUDS | Pipeline metrics via PMC |
-| SPPS compresses to 3.28 B/node with zstd-3 | Block E |
+| SPPS is **O(n)** linear time | Block B: R² metrics |
+| SPPS is correct by construction | Block A validation outputs |
+| SPPS speedups | Block D benchmark |
+| SPPS pipeline performance | Block G end to end benchmark |
+| SPPS memory efficiency | Memory profiling |
+| SPPS achieves fewer retired instructions than LOUDS | Pipeline metrics via PMC |
+| SPPS compression ratios | Block E |
 
 ---
 
@@ -371,10 +371,10 @@ All results natively integrate inside Linux using `perf stat` across basic count
 
 | Method | Peak RSS (MB) | Instructions (B) | Cycles (B) | IPC | Inst/node | Cycles/node |
 |---|---|---|---|---|---|---|
-| **SPPS** | **174** | 14.26 | 3.43 | 4.15 | 6.13 | 1.48 |
-| LOUDS (O(1) accel.) | 168 | 20.29 | 5.14 | 3.95 | 8.72 | 2.21 |
-| FlatBuffers | 241 | 29.05 | 6.18 | 4.69 | 12.49 | 2.66 |
-| Protobuf (Arena) | 356 | 25.79 | 6.04 | 4.27 | 11.09 | 2.60 |
+| **SPPS** | **[TBD]** | [TBD] | [TBD] | [TBD] | [TBD] | [TBD] |
+| LOUDS (O(1) accel.) | [TBD] | [TBD] | [TBD] | [TBD] | [TBD] | [TBD] |
+| FlatBuffers | [TBD] | [TBD] | [TBD] | [TBD] | [TBD] | [TBD] |
+| Protobuf (Arena) | [TBD] | [TBD] | [TBD] | [TBD] | [TBD] | [TBD] |
 
 _RSS tracked via exact equivalents derived utilizing `/usr/bin/time -v`_. 
 
